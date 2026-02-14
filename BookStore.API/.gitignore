@@ -28,7 +28,7 @@ nupkg/
 *.sln.docstates
 
 # Build results
-bin/
+[Bb]in\\Debug/
 [Dd]ebug/
 [Dd]ebugPublic/
 [Rr]elease/
